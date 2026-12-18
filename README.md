@@ -1,28 +1,78 @@
-# iBeta Level 1 Dataset: Facial Liveness Detection and Anti-Spoofing
-### Dataset for iBeta Level 1 certification (ISO 30107-3 standard), pad tests for liveness detection
-The dataset consists of more than **28,800** video attacks of **7** different types specifically curated for a passing **iBeta Level 1** and getting a certification. It is compliant with the **ISO 30107-3** standard, which sets the highest quality requirements for biometric testing and attack detection. 
-By geting the **iBeta Level 1 certification**, biometric technology companies demonstrate their commitment to developing robust and reliable biometric systems that can effectively detect and prevent fraud - 
-**[Get the data](https://unidata.pro/datasets/ibeta-level-1-video-attacks/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1)**
-## Attacks in the dataset
-![](https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F22059654%2Fcbfe41005e61c371f8ad6956efdf25e9%2FFrame%20120%20(1).png?generation=1724161454268271&alt=media)
-This dataset is designed to evaluate the performance of face recognition and authentication systems in detecting presentation attacks, it includes different pad tests.
-Each attack was filmed on an **Apple iPhone** and **Google Pixel**.
-1. **2D Mask**: printed photos of people cut out along the contour
-2. **Wrapped 2D Mask**: printed photos of people attached to a cylinder
-3. **2D Mask with Eyeholes**: printed photos of people with holes for eyes
-4. **3D Mask**: portraits consisting of several connected cardboard masks
-5. **Smartphone Replay**: a person's photo demonstrated on a phone screen
-6. **PC Replay**: a person's photo demonstrated on a computer screen
-7. **Real Person**: real videos of people
-## 💵 Buy the Dataset: This is a limited preview of the data. To access the full dataset, please contact us at [https://unidata.pro](https://unidata.pro/datasets/ibeta-level-1-video-attacks/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1) to discuss your requirements and pricing options.
-## Metadata for the dataset
 
-| Gender / Ethnicity | Black People | Caucasians | Total |
-| --- | --- | --- | --- |
-| FEMALE | 2 | 23 | 25 |
-| MALE | 12 | 13 | 25 |
-| Total | 14 | 36 | 50 |
+iBeta Level 1 Dataset contains **real and presentation-attack videos** for face liveness detection. 50 people were filmed in **12 scenarios** – real face, 2D masks, a 3D mask and screen replays – that follow the attack types of **iBeta Level 1 (ISO/IEC 30107-3)** PAD testing. Use it to train anti-spoofing models and to test them before certification. – **[Get the full dataset](https://unidata.pro/datasets/ibeta-level-1-video-attacks/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1)**
 
-![](https://www.googleapis.com/download/storage/v1/b/kaggle-user-content/o/inbox%2F22059654%2F1b66b204f0375df6f74e385b8aca0420%2FFrame%20123.png?generation=1724169445788884&alt=media)
-The iBeta Level 1 dataset is an essential tool for the biometrics industry, as it helps to ensure that biometric systems meet the highest standards of anti-spoofing technology. This dataset is used by various biometric companies in various applications and products to test and improve their *biometric authentication solutions, face recognition systems, and facial liveness detection methods.*
-## 🌐 [UniData](https://unidata.pro/datasets/ibeta-level-1-video-attacks/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1) provides high-quality datasets, content moderation, data collection and annotation for your AI/ML projects 
+## Example of the data
+![](images/iBeta%20Level%201_collage%20A.png)
+
+## Dataset at a glance
+| | |
+|---|---|
+| Videos | 35,800 |
+| People | 50 (716 videos per person) |
+| Scenarios | 12: real + 11 attacks |
+| Recording phones | Samsung Galaxy A53, OPPO A18, iPhone 14, Xiaomi Redmi Note 12 Pro+ |
+| Video | MP4, ~5 s, vertical: 4K 2160×3840 (75%) and Full HD 1080×1920 (25%) |
+| Conditions | 10 backgrounds + no background · full face, left, right · close and very close camera |
+
+Every scenario was recorded in parallel on two phones.
+
+## Attack scenarios
+| # | Scenario | Videos |
+|---|---|---|
+| 1 | Real (bona fide), no attack | 11,000 |
+| 2 | 2D printed mask on a table, not cut along the contour | 3,200 |
+| 3 | 2D mask cut along the contour, wrapped around a cylinder | 3,200 |
+| 4 | 2D mask worn by a person, eyes not cut | 3,200 |
+| 5 | 2D mask worn by a person, eyes not cut, glasses on top | 1,600 |
+| 6 | 2D mask worn by a person, cut-out eyes | 1,200 |
+| 7 | 2D mask worn by a person, cut-out eyes, glasses on top | 1,200 |
+| 8 | 3D volumetric mask on a table: nose, forehead, chin, shoulders | 3,200 |
+| 9 | Replay on a monitor | 2,000 |
+| 10 | Replay on a phone | 3,000 |
+| 11 | Replay on a tablet | 1,000 |
+| 12 | Replay on a laptop | 2,000 |
+
+## Demographics (by person)
+- **Gender:** male 26 (52%), female 24 (48%)
+- **Ethnicity:** European 30 (60%), Asian 10 (20%), African 10 (20%)
+- **Age:** 19–67 years, median 31
+- **Appearance:** makeup, scars, piercings, beard, mustache, baldness – or none
+
+![](images/iBeta%20Level%201_statistics.png)
+
+## Metadata
+| Field | Description |
+|---|---|
+| set_number | Person ID, 1–50 |
+| attack_type, Name_of_the_attack | Scenario code 1–12 and its name, with the recording setup (device 1 or device 2) |
+| Attribute | Attack variant: glasses, sunglasses, glossy or matte paper, or none |
+| Background | Background ID: № 1–№ 10 or no background |
+| Angle | Head angle: full face, left, right |
+| Camera_position | Camera distance: close, very close |
+| Recording_device_model | Phone that recorded the video |
+| Model_of_the_demonstration_device | Phone, tablet, monitor or laptop used for a replay attack |
+| Video_resolution | 2160×3840 or 1080×1920 |
+| Peculiarities | Appearance features: makeup, scar, piercing, beard, mustache, bald or none |
+| Age_at_time_of_shooting, Gender, Race | Age, gender and ethnicity of the person |
+
+The preview CSV uses a simplified one-row-per-video format.
+
+## 💵 Buy the Dataset
+This is a limited preview: videos of one participant in 8 scenarios, with metadata in `iBeta_level_1.csv`. The full dataset is available under a commercial license – [contact us](https://unidata.pro/datasets/ibeta-level-1-video-attacks/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1).
+
+## Use cases
+- Training and benchmarking face liveness and PAD models
+- Internal testing before iBeta Level 1 certification
+- KYC and remote onboarding in banks and fintech
+- Biometric access control
+
+## How was the data collected?
+Recorded by the UniData team in a rented studio; each scenario was filmed in parallel on two phones.
+
+## Similar datasets
+- [iBeta Level 2 Dataset](https://unidata.pro/datasets/ibeta-level-2-video-attacks/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1)
+- [iBeta Kids Dataset](https://unidata.pro/datasets/ibeta-kids/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1)
+- [Anti-Spoofing Real Videos Dataset](https://unidata.pro/datasets/face-anti-spoofing/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1)
+- [Synthetic Passports Dataset](https://unidata.pro/datasets/synthetic-passports/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1)
+
+🌐 [UniData](https://unidata.pro/datasets/ibeta-level-1-video-attacks/?utm_source=github&utm_medium=referral&utm_campaign=ibeta-level-1) provides high-quality datasets, data collection and annotation for AI/ML projects.
